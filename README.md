@@ -1,7 +1,7 @@
 <h1 align="center">Ahmed Osman 👋</h1>
 
 <p align="center">
-  <b>Data Science Enthusiast | Python Developer | Fresh Graduate 2025</b><br/>
+  <b>ML & Data Science | Python Developer | Fresh Graduate 2025</b><br/>
   <i>Turning data into decisions — one model at a time.</i>
 </p>
 
